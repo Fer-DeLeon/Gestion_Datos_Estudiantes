@@ -19,3 +19,20 @@ El núcleo del proyecto se basa en la manipulación de estructuras de datos para
 * **Lenguaje:** Python.
 * **Paradigma:** Programación Estructural y Modular.
 * **Conceptos clave:** Lógica Matricial, Validación de Datos, Algoritmos de Ordenamiento.
+
+## ▶️ Cómo ejecutarlo
+
+Requisitos: Python 3.10 o superior (el menú usa `match`).
+
+```bash
+cd Parcial
+python Main.py
+```
+
+---
+
+## Autor
+
+**Fernando De León** — Técnico Universitario en Programación (UTN, Facultad Regional Avellaneda)
+[LinkedIn](https://www.linkedin.com/in/fernando-nicolas-de-leon) · [GitHub](https://github.com/Fer-DeLeon)
+
